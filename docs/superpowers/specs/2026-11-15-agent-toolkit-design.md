@@ -242,7 +242,7 @@ Para cada uno: responsabilidad, contrato mínimo, referente y límites. Los nomb
 - Posts de Anthropic sobre auto mode y sandboxing de Claude Code (relevantes para aprobaciones), no leídos.
 
 ## 11. Relación con trabajo previo
-- **ADR 0002 (PR #724, knowtis-app):** queda superado por este diseño; se cierra sin merge o se reescribe cuando se apruebe este documento.
+- **ADR 0002 (PR #724, knowtis-app):** se fusionó como Accepted el 2026-11-18 y no queda superado: cubre la línea TypeScript (`llm-router` y nada más) y este diseño la de Python. La enmienda del 2026-12-18 (knowtis-app#736) registra esa división y que las reglas del guard pueden divergir entre lenguajes.
 - **llm-router:** sigue en TS y con su plan de mantenimiento en t16; no forma parte de este corte.
 - **pialy:** fuente de casos de aceptación para `payments-core` y `webhooks`; el diseño se declara en la entrega (9.2).
 
